@@ -13,11 +13,15 @@
 
 ## Red Sandstone Copper Ore
 
+### Related Links
 
 
 ## Sandstone Iron Ore
 
 ### Related Links
+
+## Red Sandstone Iron Ore
+
 
 
 ## Sandstone Gold Ore
